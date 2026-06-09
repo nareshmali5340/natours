@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout | NATURE MART</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css?v=20260417e" />
+  </head>
+  <body data-page="checkout">
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <a href="index.html" class="brand">
+          <span class="logo">🌾</span>
+          <span>NATURE MART</span>
+        </a>
+        <div class="nav-search">
+          <input
+            type="search"
+            id="nav-search"
+            placeholder="Search products..."
+          />
+        </div>
+        <div class="nav-links" id="dynamic-nav"></div>
+      </div>
+    </nav>
+
+    <main class="container app-main">
+      <h1>Payment & Checkout</h1>
+      <div id="checkout-message"></div>
+      <section class="panel">
+        <form id="checkout-form">
+          <label>Full Name<input type="text" name="fullName" required /></label>
+          <label>Phone<input type="text" name="phone" required /></label>
+          <label
+            >Address<input type="text" name="addressLine" required
+          /></label>
+          <div class="inline">
+            <label>City<input type="text" name="city" required /></label>
+            <label>State<input type="text" name="state" required /></label>
+            <label>Pincode<input type="text" name="pincode" required /></label>
+          </div>
+          <label
+            >Payment Method
+            <select name="paymentMethod" required>
+              <option value="COD">Cash on Delivery</option>
+              <option value="RAZORPAY">Razorpay</option>
+            </select>
+          </label>
+
+          <div class="inline" style="margin-bottom: 0.5rem">
+            <button
+              type="button"
+              class="btn secondary"
+              id="pay-now-btn"
+              style="display: none"
+            >
+              Pay Now
+            </button>
+          </div>
+
+          <p
+            id="payment-status-text"
+            style="margin: 0 0 0.7rem; color: #5b4d3e"
+          ></p>
+
+          <button type="submit" id="place-order-btn">Place Order</button>
+        </form>
+      </section>
+    </main>
+
+    <div id="chatbot-mount"></div>
+
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script src="assets/js/config.js?v=20260417e"></script>
+    <script src="assets/js/app.js?v=20260417e"></script>
+    <script src="assets/js/pages.js?v=20260417e"></script>
+    <script src="assets/js/chatbot.js?v=20260417e"></script>
+  </body>
+</html>

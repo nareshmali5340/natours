@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff8a5c"/>
+      <stop offset="100%" stop-color="#f7d46b"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f8b4c"/>
+      <stop offset="100%" stop-color="#8bdc72"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" rx="48" fill="url(#bg)"/>
+  <circle cx="980" cy="160" r="130" fill="rgba(255,255,255,0.16)"/>
+  <circle cx="190" cy="740" r="160" fill="rgba(255,255,255,0.12)"/>
+  <g transform="translate(185,165)">
+    <path d="M110 360c0-94 70-171 160-171h320c90 0 160 77 160 171v53c0 68-55 123-123 123H233c-68 0-123-55-123-123z" fill="#7a431a" opacity="0.92"/>
+    <path d="M176 362c0-56 45-101 101-101h466c56 0 101 45 101 101v28c0 40-32 72-72 72H248c-40 0-72-32-72-72z" fill="#8e5627"/>
+    <circle cx="285" cy="250" r="72" fill="#d8322a"/>
+    <circle cx="385" cy="220" r="88" fill="#ffb81f"/>
+    <circle cx="518" cy="248" r="74" fill="#3b9e3d"/>
+    <circle cx="620" cy="220" r="92" fill="#ff6b6b"/>
+    <circle cx="708" cy="262" r="66" fill="#5d7fe6"/>
+    <ellipse cx="285" cy="247" rx="30" ry="92" fill="rgba(255,255,255,0.16)"/>
+    <ellipse cx="384" cy="215" rx="36" ry="110" fill="rgba(255,255,255,0.18)"/>
+    <ellipse cx="520" cy="246" rx="31" ry="95" fill="rgba(255,255,255,0.14)"/>
+    <ellipse cx="619" cy="218" rx="36" ry="118" fill="rgba(255,255,255,0.16)"/>
+    <ellipse cx="708" cy="260" rx="27" ry="84" fill="rgba(255,255,255,0.14)"/>
+    <path d="M378 156c0-37 32-68 72-68 18 0 35 6 48 17 13-11 30-17 48-17 40 0 72 31 72 68 0 43-34 79-72 120-25 26-50 44-48 44s-24-18-48-44c-38-41-72-77-72-120z" fill="url(#leaf)"/>
+    <path d="M420 123c-6-22 3-46 22-61 22-17 53-20 78-6 17 10 30 26 37 45" fill="none" stroke="#126c36" stroke-width="16" stroke-linecap="round"/>
+  </g>
+  <text x="78" y="790" fill="#fff" font-family="Poppins, Arial, sans-serif" font-size="64" font-weight="700">Fresh Fruits</text>
+  <text x="80" y="842" fill="#fff" opacity="0.92" font-family="Inter, Arial, sans-serif" font-size="30">Seasonal fruit selection for everyday shopping</text>
+</svg>

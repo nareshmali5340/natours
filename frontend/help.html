@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Help Center | NATURE MART</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css?v=20260413ae" />
+  </head>
+  <body data-page="help">
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <a href="index.html" class="brand">
+          <span class="logo">🌾</span>
+          <span>NATURE MART</span>
+        </a>
+        <div class="nav-search">
+          <input
+            type="search"
+            id="nav-search"
+            placeholder="Search products..."
+          />
+        </div>
+        <div class="nav-links" id="dynamic-nav"></div>
+      </div>
+    </nav>
+
+    <main class="container app-main">
+      <section class="panel">
+        <h1>Help Center</h1>
+        <p>
+          Need assistance with orders, account, delivery or payments? Explore
+          quick answers below or send us a message.
+        </p>
+      </section>
+
+      <section class="panel">
+        <h2>Frequently Asked Questions</h2>
+        <div style="display: grid; gap: 0.8rem; margin-top: 0.9rem">
+          <details>
+            <summary>How can I track my order?</summary>
+            <p>Login and open Dashboard to track live order status updates.</p>
+          </details>
+          <details>
+            <summary>What payment methods are supported?</summary>
+            <p>
+              We support Cash on Delivery and Razorpay card/netbanking where
+              available.
+            </p>
+          </details>
+          <details>
+            <summary>How do I cancel or return an order?</summary>
+            <p>
+              Contact support within 24 hours from delivery for eligible return
+              requests.
+            </p>
+          </details>
+          <details>
+            <summary>How can I update my delivery address?</summary>
+            <p>
+              During checkout, enter the new shipping details before placing the
+              order.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Contact Support</h2>
+        <div id="help-msg"></div>
+        <form id="help-contact-form" style="margin-top: 0.8rem">
+          <label>Name<input type="text" name="name" required /></label>
+          <label>Email<input type="email" name="email" required /></label>
+          <label
+            >Issue Type
+            <select name="type" required>
+              <option value="Order">Order</option>
+              <option value="Payment">Payment</option>
+              <option value="Delivery">Delivery</option>
+              <option value="Account">Account</option>
+              <option value="Other">Other</option>
+            </select>
+          </label>
+          <label
+            >Message<textarea name="message" rows="4" required></textarea>
+          </label>
+          <button type="submit">Submit Request</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <div class="store-info-head">
+          <h2>Store Information</h2>
+          <div class="store-info-chips">
+            <span class="badge">NATURE MART</span>
+            <span class="badge success">Open Daily</span>
+          </div>
+        </div>
+        <p class="store-address">NATURE MART, Bhopal, Madhya Pradesh</p>
+        <p class="store-hours">Support Hours: 8:00 AM - 8:00 PM (All Days)</p>
+
+        <div class="store-map-card" aria-label="Store location map">
+          <iframe
+            class="store-map-frame"
+            title="NATURE MART location map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=77.352%2C23.195%2C77.468%2C23.304&layer=mapnik&marker=23.2599%2C77.4126"
+          ></iframe>
+        </div>
+
+        <div class="store-map-actions">
+          <a
+            class="btn"
+            href="https://www.google.com/maps/search/?api=1&query=NATURE+MART+Bhopal"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Get Directions</a
+          >
+          <a class="btn secondary" href="tel:+917304086374">Call Store</a>
+        </div>
+      </section>
+    </main>
+
+    <div id="chatbot-mount"></div>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/pages.js"></script>
+    <script src="assets/js/chatbot.js"></script>
+    <script>
+      const helpForm = document.querySelector("#help-contact-form");
+      const helpMsg = document.querySelector("#help-msg");
+
+      helpForm?.addEventListener("submit", (event) => {
+        event.preventDefault();
+        helpMsg.innerHTML =
+          '<div class="message success">Thanks! Your request has been submitted. Our team will contact you soon.</div>';
+        helpForm.reset();
+      });
+    </script>
+  </body>
+</html>

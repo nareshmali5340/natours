@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | NATURE MART</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css?v=20260413ae" />
+  </head>
+  <body data-page="login">
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <a href="index.html" class="brand">
+          <span class="logo">🌾</span>
+          <span>NATURE MART</span>
+        </a>
+        <div class="nav-search">
+          <input
+            type="search"
+            id="nav-search"
+            placeholder="Search products..."
+          />
+        </div>
+        <div class="nav-links" id="dynamic-nav"></div>
+      </div>
+    </nav>
+
+    <main class="container app-main">
+      <h1>Authentication</h1>
+      <div id="auth-message"></div>
+      <section class="panel auth-panel">
+        <div id="login-view">
+          <h2>Login</h2>
+          <form id="login-form">
+            <label>Email<input type="email" name="email" required /></label>
+            <label
+              >Password<input type="password" name="password" required
+            /></label>
+            <button type="submit">Login</button>
+          </form>
+          <p class="auth-switch-text">
+            If not created account?
+            <a href="#" id="show-signup-link">Sign up</a>
+          </p>
+        </div>
+
+        <div id="signup-view" class="hidden">
+          <h2>Signup</h2>
+          <form id="register-form">
+            <label>Name<input type="text" name="name" required /></label>
+            <label>Email<input type="email" name="email" required /></label>
+            <label
+              >Password<input
+                type="password"
+                name="password"
+                minlength="6"
+                required
+            /></label>
+            <div class="signup-consent">
+              <p class="signup-consent-title">
+                A few grocery account agreements
+              </p>
+              <label class="consent-item">
+                <input type="checkbox" name="agreeTerms" required />
+                <span>
+                  I agree to NATURE MART Grocery Terms and acceptable use
+                  guidelines.
+                </span>
+              </label>
+              <label class="consent-item">
+                <input type="checkbox" name="agreePrivacy" required />
+                <span>
+                  I consent to collection and use of my information for order
+                  delivery, billing, and support.
+                </span>
+              </label>
+              <label class="consent-item">
+                <input type="checkbox" name="promoOptIn" />
+                <span>
+                  Send me grocery offers and festival discounts. I can
+                  unsubscribe anytime.
+                </span>
+              </label>
+            </div>
+            <button type="submit">Create Account</button>
+          </form>
+          <p class="auth-switch-text">
+            Already have an account?
+            <a href="#" id="show-login-link">Login</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <div id="chatbot-mount"></div>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/pages.js"></script>
+    <script src="assets/js/chatbot.js"></script>
+  </body>
+</html>

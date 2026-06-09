@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#247c4d"/>
+      <stop offset="100%" stop-color="#86c96d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" rx="48" fill="url(#bg)"/>
+  <circle cx="975" cy="170" r="120" fill="rgba(255,255,255,0.15)"/>
+  <circle cx="190" cy="740" r="170" fill="rgba(255,255,255,0.11)"/>
+  <g transform="translate(165,150)">
+    <path d="M140 482c0-114 90-206 204-206h287c114 0 206 92 206 206 0 80-60 141-140 141H280c-80 0-140-61-140-141z" fill="#5f3d1e"/>
+    <path d="M175 470c0-73 59-132 132-132h390c73 0 132 59 132 132 0 53-43 96-96 96H271c-53 0-96-43-96-96z" fill="#7b4c26"/>
+    <ellipse cx="310" cy="334" rx="88" ry="110" fill="#58af49"/>
+    <ellipse cx="445" cy="300" rx="102" ry="127" fill="#7fd45b"/>
+    <ellipse cx="582" cy="342" rx="90" ry="108" fill="#48a83e"/>
+    <ellipse cx="706" cy="308" rx="110" ry="133" fill="#9ee06b"/>
+    <path d="M444 175c-14-32-3-72 25-93 37-28 90-21 118 15 20 26 23 61 9 92" fill="none" stroke="#f2f7c7" stroke-width="18" stroke-linecap="round"/>
+    <path d="M366 193c-12-25-4-57 18-74 30-24 73-18 97 12 17 20 19 49 8 71" fill="none" stroke="#f2f7c7" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="310" cy="338" r="30" fill="rgba(255,255,255,0.2)"/>
+    <circle cx="446" cy="304" r="36" fill="rgba(255,255,255,0.2)"/>
+    <circle cx="582" cy="347" r="28" fill="rgba(255,255,255,0.18)"/>
+    <circle cx="706" cy="313" r="34" fill="rgba(255,255,255,0.18)"/>
+  </g>
+  <text x="78" y="790" fill="#fff" font-family="Poppins, Arial, sans-serif" font-size="64" font-weight="700">Fresh Vegetables</text>
+  <text x="80" y="842" fill="#fff" opacity="0.92" font-family="Inter, Arial, sans-serif" font-size="30">Farm-fresh greens and daily cooking essentials</text>
+</svg>

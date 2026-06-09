@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NATURE MART</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css?v=20260413ae" />
+  </head>
+  <body data-page="home">
+    <nav class="navbar">
+      <div class="container nav-inner">
+        <div class="brand-wrap">
+          <a href="index.html" class="brand">
+            <span class="logo">🌾</span>
+            <span>NATURE MART</span>
+          </a>
+        </div>
+        <div class="nav-search">
+          <input
+            type="search"
+            id="nav-search"
+            placeholder="Search products..."
+          />
+          <button type="submit" class="search-btn" aria-label="Search">
+            Search
+          </button>
+        </div>
+        <div class="nav-links" id="dynamic-nav"></div>
+      </div>
+    </nav>
+
+    <section class="market-top-strip" aria-label="Delivery trust highlights">
+      <div class="container market-top-strip-inner">
+        <div class="top-strip-item">
+          <span class="top-strip-icon" aria-hidden="true">📍</span>
+          <span>Delivering to your area</span>
+        </div>
+        <div class="top-strip-item">
+          <span class="top-strip-icon" aria-hidden="true">⚡</span>
+          <span>Quick Delivery in 30-60 mins</span>
+        </div>
+        <div class="top-strip-item">
+          <span class="top-strip-icon" aria-hidden="true">🥗</span>
+          <span>Fresh &amp; Quality Assured Products</span>
+        </div>
+      </div>
+    </section>
+
+    <main class="container app-main">
+      <section class="promo-rotator panel" aria-label="Fresh promotions">
+        <div
+          class="promo-rotator-card"
+          id="promo-rotator"
+          aria-live="polite"
+        ></div>
+        <div
+          class="promo-rotator-indicators"
+          id="promo-rotator-indicators"
+          aria-label="Promotion slides"
+        ></div>
+      </section>
+
+      <section class="market-quick-nav panel">
+        <a href="#" class="quick-link active">All Categories</a>
+        <a href="#" class="quick-link">NATURE MART</a>
+        <a href="#" class="quick-link">Ready To Cook</a>
+        <a href="#" class="quick-link">Beverages</a>
+        <a href="#" class="quick-link">Biscuits & Cookies</a>
+        <a href="#" class="quick-link">Bath & Body</a>
+        <a href="#" class="quick-link">Detergent & Fabric Care</a>
+        <a href="#" class="quick-link">Cleaners</a>
+      </section>
+
+      <section class="market-hero panel">
+        <div class="market-hero-content">
+          <p class="feature-kicker">Daily Savings</p>
+          <h1>Guaranteed Grocery Value For Every Home</h1>
+          <p>
+            Big value packs, daily essentials and premium picks in one smart
+            cart experience.
+          </p>
+          <button type="button">Shop Now</button>
+        </div>
+        <div class="market-hero-visual" aria-hidden="true">
+          <div class="hero-card card-a"></div>
+          <div class="hero-card card-b"></div>
+          <div class="hero-card card-c"></div>
+        </div>
+      </section>
+
+      <section class="panel popular-categories-panel">
+        <h2>Popular Categories</h2>
+        <div class="popular-categories-grid">
+          <article>
+            <span>🥛</span>
+            <p>Dairy</p>
+          </article>
+          <article>
+            <span>🍵</span>
+            <p>Tea</p>
+          </article>
+          <article>
+            <span>🥤</span>
+            <p>Soft Drinks</p>
+          </article>
+          <article>
+            <span>🧴</span>
+            <p>Cleaners</p>
+          </article>
+          <article>
+            <span>🧼</span>
+            <p>Bath Soaps</p>
+          </article>
+          <article>
+            <span>🪥</span>
+            <p>Toothpaste</p>
+          </article>
+          <article>
+            <span>🧴</span>
+            <p>Shampoos</p>
+          </article>
+          <article>
+            <span>🪔</span>
+            <p>Pooja Needs</p>
+          </article>
+          <article>
+            <span>🧻</span>
+            <p>Towels</p>
+          </article>
+          <article>
+            <span>☕</span>
+            <p>Coffee</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel produce-showcase-panel">
+        <div class="fruits-vegetables-container">
+          <h2>Fruits & Vegetables</h2>
+          <div class="produce-showcase-grid" id="fresh-picks-grid"></div>
+        </div>
+      </section>
+
+      <section
+        class="panel collection-explorer hidden"
+        id="collection-explorer"
+      ></section>
+
+      <section class="panel home-discovery">
+        <div class="section-heading">
+          <div>
+            <h2>Discover Products</h2>
+            <p>Filter by category or search keyword to explore fast.</p>
+          </div>
+          <div class="inline">
+            <input
+              type="search"
+              id="search-input"
+              placeholder="Search products, brands or categories"
+            />
+            <select id="category-filter">
+              <option value="">All Categories</option>
+              <option>Fruits & Vegetables</option>
+              <option>Dairy & Bakery</option>
+              <option>Snacks</option>
+              <option>Beverages</option>
+              <option>Household</option>
+              <option>Personal Care</option>
+              <option>Staples</option>
+              <option>Organic</option>
+              <option>Kids Nutrition</option>
+              <option>Premium Select</option>
+            </select>
+            <button id="search-btn" type="button">Search</button>
+            <button type="button" class="btn secondary" id="reset-category-btn">
+              Show All
+            </button>
+          </div>
+        </div>
+        <div id="category-showcase"></div>
+      </section>
+
+      <section>
+        <h2>Featured Grocery Collection</h2>
+        <div class="card-grid" id="product-grid"></div>
+      </section>
+    </main>
+
+    <footer class="market-footer">
+      <div class="container">
+        <div class="market-footer-grid">
+          <section>
+            <h3>All Categories</h3>
+            <a href="#">Grocery</a>
+            <a href="#">Fruits & Vegetables</a>
+            <a href="#">Dairy & Bakery</a>
+            <a href="#">Staples</a>
+            <a href="#">Personal Care</a>
+            <a href="#">Premium Select</a>
+          </section>
+          <section>
+            <h3>Popular Categories</h3>
+            <a href="#">Snacks & Ready To Cook</a>
+            <a href="#">Fruits & Vegetables</a>
+            <a href="#">Healthy Living</a>
+            <a href="#">Dairy & Bakery</a>
+            <a href="#">Kids Nutrition</a>
+            <a href="#">Household</a>
+          </section>
+          <section>
+            <h3>Customer Account</h3>
+            <a href="login.html">My Account</a>
+            <a href="dashboard.html">My Orders</a>
+            <a href="dashboard.html">Wishlist</a>
+            <a href="dashboard.html">Delivery Addresses</a>
+          </section>
+          <section>
+            <h3>Help & Support</h3>
+            <a href="help.html">About Us</a>
+            <a href="help.html">FAQ</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Cancellation & Return Policy</a>
+            <a href="#">Shipping & Delivery Policy</a>
+          </section>
+          <section class="contact-block">
+            <h3>Contact Us</h3>
+            <p>WhatsApp us: <strong>70003 70003</strong></p>
+            <p>Call us: <strong>1800 890 1222</strong></p>
+            <p>8:00 AM to 8:00 PM, 365 days</p>
+            <p class="contact-note">
+              Need help with orders, delivery, payments, or account issues? Our
+              support team is ready to assist.
+            </p>
+            <h4>Download the app</h4>
+            <div class="store-buttons">
+              <a href="#" class="store-btn">Google Play</a>
+              <a href="#" class="store-btn">App Store</a>
+            </div>
+          </section>
+        </div>
+        <div class="market-footer-bottom">
+          <p>© 2026 NATURE MART. Crafted for modern grocery commerce.</p>
+          <p>Best viewed on modern Chrome, Edge, Firefox and Safari.</p>
+        </div>
+      </div>
+    </footer>
+
+    <div id="chatbot-mount"></div>
+
+    <script src="assets/js/config.js?v=20260417c"></script>
+    <script src="assets/js/app.js?v=20260417c"></script>
+    <script src="assets/js/pages.js?v=20260417c"></script>
+    <script src="assets/js/chatbot.js?v=20260417c"></script>
+  </body>
+</html>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5a3a22"/>
+      <stop offset="100%" stop-color="#c17d46"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" rx="48" fill="url(#bg)"/>
+  <circle cx="985" cy="160" r="120" fill="rgba(255,255,255,0.14)"/>
+  <circle cx="175" cy="742" r="165" fill="rgba(255,255,255,0.1)"/>
+  <g transform="translate(170,120)">
+    <rect x="130" y="210" width="610" height="350" rx="24" fill="#f8f2e7"/>
+    <rect x="180" y="255" width="220" height="90" rx="16" fill="#d7b27c"/>
+    <rect x="430" y="255" width="260" height="90" rx="16" fill="#d7b27c"/>
+    <rect x="180" y="372" width="510" height="148" rx="18" fill="#f2e7d7"/>
+    <path d="M360 570c0-108 90-194 200-194s200 86 200 194c0 154-200 240-200 240S360 724 360 570z" fill="#ff6b35"/>
+    <circle cx="560" cy="565" r="78" fill="#fff4ea"/>
+    <circle cx="560" cy="565" r="32" fill="#ff6b35"/>
+    <path d="M535 565h50M560 540v50" stroke="#fff4ea" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <text x="78" y="790" fill="#fff" font-family="Poppins, Arial, sans-serif" font-size="64" font-weight="700">Store Location</text>
+  <text x="80" y="842" fill="#fff" opacity="0.92" font-family="Inter, Arial, sans-serif" font-size="30">Find the grocery store location and visit us easily</text>
+</svg>
