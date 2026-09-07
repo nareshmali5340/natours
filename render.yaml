@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: natours
+    env: node
+    rootDir: .
+    buildCommand: npm run install-all
+    startCommand: npm start

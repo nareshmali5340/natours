@@ -1,0 +1,13 @@
+{
+  "name": "final-project",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix backend start",
+    "dev": "npm --prefix backend run dev",
+    "install-backend": "npm --prefix backend install",
+    "install-frontend": "cd frontend && (npm install || echo \"no frontend package.json\")",
+    "install-all": "npm run install-backend && npm run install-frontend",
+    "serve-frontend": "npx serve frontend -l 3000"
+  }
+}

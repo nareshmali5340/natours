@@ -51,7 +51,7 @@ Backend runs on `http://localhost:5000`
    - Set `RAZORPAY_KEY_ID` for online payment flow
 4. Run frontend:
    ```bash
-   npm run start
+      
    ```
 
 Frontend runs on `http://127.0.0.1:5500`

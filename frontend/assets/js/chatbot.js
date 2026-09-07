@@ -1,5 +1,6 @@
 const initChatbot = () => {
   const mount = document.getElementById("chatbot-mount");
+  if (!mount) return;
 
   mount.innerHTML = `
     <div class="chatbot closed" id="chatbot-widget">
@@ -55,13 +56,25 @@ const initChatbot = () => {
   };
 
   const findAnswer = (message) => {
-    const msg = message.toLowerCase();
-    for (const [keywords, answer] of Object.entries(qaDatabase)) {
-      const keys = keywords.split("|");
-      if (keys.some((key) => msg.includes(key))) {
-        return answer;
-      }
-    }
+    const msg = message.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    const intentRules = [
+      [/\b(order|orders|track|tracking|cancel|delayed|delivery status)\b/, qaDatabase["order|order status|track"]],
+      [/\b(cart|basket|add to cart|remove from cart|checkout)\b/, "You can add products to Cart, change quantity, remove items, and continue to Checkout."],
+      [/\b(coupon|promo|discount|offer|welcome10|fresh20|save150)\b/, "Available coupons: WELCOME10 (10% off above INR 299), FRESH20 (20% off above INR 599), and SAVE150 (INR 150 off above INR 999)."],
+      [/\b(payment|pay|razorpay|card|cod|cash)\b/, qaDatabase["payment|razorpay|card"]],
+      [/\b(delivery|shipping|slot|address|area)\b/, qaDatabase["delivery|shipping|where"]],
+      [/\b(price|cost|rate|rates)\b/, qaDatabase["price|cost|rates"]],
+      [/\b(return|exchange|refund)\b/, qaDatabase["return|exchange|refund"]],
+      [/\b(product|item|fruit|fruits|vegetable|vegetables|grocery|category|categories)\b/, qaDatabase["product|item|fresh produce|packaged foods|kitchen staples|dairy|beverages|personal care|home care"]],
+      [/\b(login|log in|signup|sign up|account)\b/, qaDatabase["account|login|signup"]],
+      [/\b(hi|hello|hey|greetings)\b/, qaDatabase["hi|hello|greetings"]],
+      [/\b(thanks|thank you)\b/, qaDatabase["thanks|thank you"]],
+      [/\b(bye|goodbye)\b/, qaDatabase["bye|goodbye"]],
+    ];
+
+    const match = intentRules.find(([pattern]) => pattern.test(msg));
+    if (match) return match[1];
+
     return "I didn't quite understand that. Could you rephrase your question? I'm here to help! 😊";
   };
 

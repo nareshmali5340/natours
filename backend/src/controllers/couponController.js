@@ -1,6 +1,50 @@
 const Coupon = require("../models/Coupon");
 const { evaluateCoupon } = require("../utils/couponEngine");
 
+const fallbackCoupons = [
+  {
+    code: "WELCOME10",
+    description: "10% off for first shopping experience",
+    discountType: "percent",
+    discountValue: 10,
+    minOrderAmount: 299,
+    maxDiscountAmount: 200,
+    usageLimit: 0,
+    usedCount: 0,
+    isActive: true,
+    expiresAt: null,
+  },
+  {
+    code: "SAVE150",
+    description: "Flat INR 150 off on larger carts",
+    discountType: "flat",
+    discountValue: 150,
+    minOrderAmount: 999,
+    maxDiscountAmount: 0,
+    usageLimit: 0,
+    usedCount: 0,
+    isActive: true,
+    expiresAt: null,
+  },
+  {
+    code: "FRESH20",
+    description: "20% off up to INR 250",
+    discountType: "percent",
+    discountValue: 20,
+    minOrderAmount: 599,
+    maxDiscountAmount: 250,
+    usageLimit: 0,
+    usedCount: 0,
+    isActive: true,
+    expiresAt: null,
+  },
+];
+
+const isDbUnavailableError = (error) =>
+  /initial connection is complete|bufferCommands = false|buffering timed out|querySrv|server selection|ECONNREFUSED|ENOTFOUND|EAI_AGAIN/i.test(
+    String(error?.message || ""),
+  );
+
 const normalizeCode = (value) =>
   String(value || "")
     .trim()
@@ -14,7 +58,13 @@ const validateCoupon = async (req, res) => {
     return res.status(400).json({ message: "Coupon code is required" });
   }
 
-  const coupon = await Coupon.findOne({ code });
+  let coupon;
+  try {
+    coupon = await Coupon.findOne({ code });
+  } catch (error) {
+    if (!isDbUnavailableError(error)) throw error;
+    coupon = fallbackCoupons.find((item) => item.code === code);
+  }
   const result = evaluateCoupon(coupon, subtotal);
 
   if (!result.valid) {

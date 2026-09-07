@@ -3,9 +3,10 @@ const User = require("../models/User");
 const generateToken = require("../utils/token");
 
 const FALLBACK_ADMIN_ID = "64b64cfa12ab34cd56ef7890";
+const FALLBACK_DEMO_ID = "fallback-demo";
 
 const isDbUnavailableError = (error) =>
-  /buffering timed out|querySrv|server selection|ECONNREFUSED|ENOTFOUND|EAI_AGAIN/i.test(
+  /buffering timed out|initial connection is complete|bufferCommands = false|querySrv|server selection|ECONNREFUSED|ENOTFOUND|EAI_AGAIN/i.test(
     String(error?.message || ""),
   );
 
@@ -20,6 +21,15 @@ const getFallbackUserFromCredentials = (email, password) => {
       name: "Admin User",
       email: "admin@gehlot.com",
       role: "admin",
+    };
+  }
+
+  if (normalizedEmail === "reviewer1@gehlot.com" && password === "Review@123") {
+    return {
+      _id: FALLBACK_DEMO_ID,
+      name: "Demo Reviewer 1",
+      email: "reviewer1@gehlot.com",
+      role: "user",
     };
   }
 

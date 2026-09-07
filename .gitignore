@@ -23,6 +23,7 @@ Thumbs.db
 # Build outputs
 dist/
 build/
+backend/public/
 
 # Misc
 .cache/

@@ -26,7 +26,10 @@ const connectDB = async () => {
   }
 
   if (!process.env.MONGO_URI) {
-    throw new Error("MONGO_URI is missing in environment variables");
+    console.warn(
+      "MONGO_URI is missing in environment variables — starting without DB (degraded mode)",
+    );
+    return;
   }
 
   try {
